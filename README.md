@@ -43,6 +43,7 @@ This is a list of awesome articles about object detection. If you want to read t
 
 Based on handong1587's github: https://handong1587.github.io/deep_learning/2015/10/09/object-detection.html
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for object detection workflow orchestration, automated vision pipeline management, and multi-agent coordination. MIT licensed.
 # Survey
 
 **Imbalance Problems in Object Detection: A Review**
