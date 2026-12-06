@@ -49,6 +49,7 @@ Based on handong1587's github: https://handong1587.github.io/deep_learning/2015/
 
 - intro: under review at TPAMI
 - arXiv: <https://arxiv.org/abs/1909.00169>
+- [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Free MCP server for searching object detection preprints and abstracts on arXiv.
 
 **Recent Advances in Deep Learning for Object Detection**
 
